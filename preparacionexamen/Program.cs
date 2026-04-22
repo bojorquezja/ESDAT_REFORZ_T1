@@ -20,3 +20,13 @@ o	ListaEnlazadaS
     •	GetGato(posición: int): Gato .- Método que recibe de parámetro la posición de un Gato. Retorna el Gato que hay en esa posición de la lista enlazada simple.
     •	SegundaMitad(): ListaEnlazadaS .- Método que no recibe parámetros. Retorna una lista enlazada donde solo están la segunda mitad de los gatos, es decir que la primera mitad de gatos se pierden.
  */
+
+using preparacionexamen;
+
+ListaEnlazadaS l =  new ListaEnlazadaS();
+l.Agrega2daPos("M1", 4, 100);
+Console.WriteLine(l.Imprime());
+l.Agrega2daPos("M3", 5, 200);
+Console.WriteLine(l.Imprime());
+l.Agrega2daPos("M2", 6, 300);
+Console.WriteLine(l.Imprime());
