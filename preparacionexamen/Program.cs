@@ -26,7 +26,12 @@ using preparacionexamen;
 ListaEnlazadaS l =  new ListaEnlazadaS();
 l.Agrega2daPos("M1", 4, 100);
 Console.WriteLine(l.Imprime());
-l.Agrega2daPos("M3", 5, 200);
+l.Agrega2daPos("M4", 5, 200);
 Console.WriteLine(l.Imprime());
-l.Agrega2daPos("M2", 6, 300);
+l.Agrega2daPos("M3", 6, 300);
+l.Agrega2daPos("M2", 2, 300);
 Console.WriteLine(l.Imprime());
+Console.WriteLine(l.Cantidad());
+
+ListaEnlazadaS n = l.SegundaMitad();
+Console.WriteLine(n.Imprime());

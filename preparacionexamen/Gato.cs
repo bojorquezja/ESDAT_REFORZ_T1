@@ -20,7 +20,7 @@ namespace preparacionexamen {
         }
 
         public override string? ToString() {
-            return $"Soy {Nombre}, tengo {Edad}, cuesto S/{PrecioCompra}";
+            return $"{Nombre} de {Edad} años (S/{PrecioCompra})";
         }
     }
 }

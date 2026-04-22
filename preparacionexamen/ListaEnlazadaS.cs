@@ -25,7 +25,18 @@ namespace preparacionexamen {
             }
             
             //si habian varios >2
-        } 
+        }
+
+        public int Cantidad() {
+            NodoS tmp = Primero;
+            int cont = 0;
+            while (tmp != null) {
+                cont++;
+                tmp = tmp.Sig;
+            }
+            return cont;
+        }
+
         public string Imprime() {
             NodoS tmp = Primero;
             string str = "";
@@ -34,6 +45,20 @@ namespace preparacionexamen {
                 tmp = tmp.Sig;
             }
             return str;
+        }
+
+        public ListaEnlazadaS SegundaMitad() {
+            int mitad = (int)(Cantidad() / 2);
+            ListaEnlazadaS nueva = new ListaEnlazadaS();
+            NodoS tmp = Primero;
+            
+            for (int cont = 1; cont <= mitad; cont++) {
+                
+                tmp = tmp.Sig;
+            }
+            nueva.Primero = tmp;
+            return nueva;
+
         }
     }
 }
